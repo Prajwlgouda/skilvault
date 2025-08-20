@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SkillVault Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- LEFT SIDE SLIDESHOW -->
+    <div class="slideshow">
+      <div class="slides">
+        <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000" alt="Art">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000" alt="Painting">
+        <img src="https://images.unsplash.com/photo-1545959976-ee65dd9dd0b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000" alt="Dance">
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000" alt="Music">
+        <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000" alt="Photography">
+      </div>
+      <div class="overlay-text">
+        <h1>Log in to showcase your talent</h1>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE LOGIN -->
+    <div class="login-section">
+      <div class="login-box">
+        <!-- Custom SkillVault Logo -->
+        <div class="logo">Skill<span>Vault</span></div>
+        
+        <h2>Welcome to SkillVault</h2>
+
+        <div class="tabs">
+          <button class="tab-btn active" onclick="showTab('login')">Login</button>
+          <button class="tab-btn" onclick="showTab('register')">Register</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="loginForm" class="form-section active">
+          <input type="email" placeholder="Email" required>
+          <input type="password" placeholder="Password" required>
+          <select class="role-select">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+          <button type="submit">Log in</button>
+          <p><a href="#">Forgot your password?</a></p>
+          <div class="or">OR</div>
+          <button type="button" class="google-btn">Continue with Google</button>
+        </form>
+
+        <!-- Registration Form -->
+        <form id="registerForm" class="form-section">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email" required>
+          <input type="password" placeholder="Password" required>
+          <input type="password" placeholder="Confirm Password" required>
+          <select class="role-select">
+            <option value="user">Register as User</option>
+            <option value="admin">Register as Admin</option>
+          </select>
+          <button type="submit">Register</button>
+          <div class="or">OR</div>
+          <button type="button" class="google-btn">Register with Google</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

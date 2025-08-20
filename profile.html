@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkillVault Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <nav class="profile-nav">
+        <div class="logo">Skill<span>Vault</span></div>
+        <div class="nav-links">
+            <a href="#" class="active">Profile</a>
+            <a href="#" onclick="showUploadModal()">Upload</a>
+            <a href="#">Skills</a>
+            <a href="#">Explore</a>
+            <a href="#">Messages</a>
+            <a href="#" id="logout">Logout</a>
+        </div>
+
+        <!-- Upload Modal -->
+        <div id="uploadModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeUploadModal()">&times;</span>
+                <h2>Upload Your Work</h2>
+                <form id="uploadForm" class="upload-form">
+                    <input type="text" placeholder="Title" required>
+                    <textarea placeholder="Description" required></textarea>
+                    <select required>
+                        <option value="">Select Category</option>
+                        <option value="art">Art</option>
+                        <option value="music">Music</option>
+                        <option value="dance">Dance</option>
+                        <option value="photography">Photography</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <input type="file" accept="image/*, video/*, audio/*" required>
+                    <button type="submit">Upload</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="profile-container">
+        <!-- Profile Header -->
+        <div class="profile-header">
+            <div class="cover-photo"></div>
+            <div class="profile-info">
+                <div class="profile-photo">
+                    <!-- Default avatar -->
+                    <img src="https://www.gravatar.com/avatar/?d=mp" alt="Profile Photo">
+                </div>
+                <div class="profile-details">
+                    <h1 id="userName">Loading...</h1>
+                    <p class="headline">Professional Headline</p>
+                    <p class="location">Location</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="profile-content">
+            <!-- About Section -->
+            <div class="profile-section">
+                <h2>About</h2>
+                <p id="userBio">Tell us about yourself...</p>
+                <button class="edit-btn" onclick="editBio()">Edit</button>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="profile-section">
+                <h2>Skills</h2>
+                <div id="skillsList" class="skills-list">
+                    <!-- Skills will be added here -->
+                </div>
+                <button class="edit-btn" onclick="addSkill()">Add Skill</button>
+            </div>
+
+            <!-- Experience Section -->
+            <div class="profile-section">
+                <h2>Experience</h2>
+                <div id="experienceList">
+                    <!-- Experience items will be added here -->
+                </div>
+                <button class="edit-btn" onclick="addExperience()">Add Experience</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="profile.js"></script>
+</body>
+</html>
